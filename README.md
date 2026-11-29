@@ -1,4 +1,4 @@
-# ML-notes
+# ML notes
 *A journey through how I am learning Machine Learning*
 
 Hi! Welcome to my very non linear journey, filled with random bursts of curiosity and revisiting machine learning concepts.
