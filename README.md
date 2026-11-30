@@ -1,7 +1,43 @@
-In this branch I understand probaboloity, permutation and combination from school 11th and 12th, 
-Notes
+Greetings from the Jedi Archives, Coruscant. May the probabilities, permutations, and combinations be with me.
 
-Problem sheets ( 4 problems per day with answers and scores)
+                 .       *        .
+        *             .              *
+              C O R U S C A N T
+           ______________________
+          /______________________\
+             |  |   /\   |  |
+             |  |  /  \  |  |
+          ___|__|_/____\_|__|___
+         /______________________\
 
-My precious, hehahah
+                  ___
+                 /   \
+                | o o |
+                 \___/
+                /|   |\
+               / |___| \
 
+       __________/ | \__________
+      /            |            \
+     v             v             v
+
+   [A B C]       {A,B,C}         [⚄]
+   [B C A]        / | \         /   \
+   [C A B]     {AB}{AC}{BC}   [✓]   [×]
+   [A C B]                     1/6   5/6
+   [B A C]
+   [C B A]
+
+      \            |            /
+       \___________|___________/
+                   |
+                  / \
+                 /   \
+                /_____\
+               |  ___  |
+               | |___| |
+               |_______|
+                   |
+                   |
+                   |
+                  ===
