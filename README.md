@@ -20,7 +20,7 @@
           K A M I N O
 
 
-Greetings from the laboratories of Kamino. May the vectors align, the loss diminish, and the gradients guide me.
+Greetings from the laboratories of Kamino, where the clone army was created and the events that shaped the Skywalker legacy unfolded. May the vectors align, the loss diminish, and the gradients guide me, just as the Force guided Luke Skywalker.
 
 
 *************** Read with your attention span ******************
