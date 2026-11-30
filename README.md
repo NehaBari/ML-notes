@@ -24,7 +24,9 @@ Greetings from the laboratories of Kamino. May the vectors align, the loss dimin
 
 
 *************** Read with your attention span ******************
-*A journey through how I am learning Machine Learning*
+*
+
+A journey through how I am learning Machine Learning*
 
 Hi! Welcome to my very non linear journey, filled with random bursts of curiosity and revisiting machine learning concepts.
 
