@@ -30,7 +30,7 @@ A journey through how I am learning Machine Learning*
 
 Hi! Welcome to my very non linear journey, filled with random bursts of curiosity and revisiting machine learning concepts.
 
-These notes are generated with the help of AI, but they reflect how my brain processes and understands ML. They are aimed at noobs like me who have always been intimidated by mathematics but never afraid of learning or understanding new concepts.
+These notes reflect how my brain processes and understands ML. They are aimed at noobs like me who have always been intimidated by mathematics but never afraid of learning or understanding new concepts.
 
 These notes explore the basics of vectors, linear algebra, and, most importantly, the geometric intuition behind mathematical concepts.
 
